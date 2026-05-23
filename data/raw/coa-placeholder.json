@@ -1,0 +1,11 @@
+{
+  "source": {
+    "name": "COA Annual Audit Report",
+    "url": "https://www.coa.gov.ph/",
+    "datasetUrl": "https://www.coa.gov.ph/reports/annual-audit-reports/",
+    "fetchedAt": "2026-05-23T00:00:00.000Z",
+    "status": "stub",
+    "errorMessage": "PDF parsing adapter not implemented yet."
+  },
+  "records": []
+}

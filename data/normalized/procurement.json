@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-05-23T14:32:27.878Z",
+  "recordCount": 3,
+  "records": [
+    {
+      "id": "pg-2024-001",
+      "agency": "Department of Health",
+      "year": 2024,
+      "category": "Medical Supplies",
+      "title": "Procurement of Regional Vaccine Cold Storage",
+      "description": "Public bidding",
+      "status": "Awarded",
+      "amount": 98000000,
+      "source": {
+        "name": "PhilGEPS Open Data",
+        "url": "https://www.philgeps.gov.ph/",
+        "datasetUrl": "https://www.philgeps.gov.ph/open-data/",
+        "recordId": "pg-2024-001",
+        "fetchedAt": "2026-05-23T14:32:27.806Z",
+        "documentDate": "2024-03-10",
+        "pageNumber": null,
+        "rawRef": "data/raw/procurement-latest.json#pg-2024-001",
+        "transformationNotes": "Normalized field names only; no value changes."
+      }
+    },
+    {
+      "id": "pg-2024-002",
+      "agency": "Department of Transportation",
+      "year": 2024,
+      "category": "Rail Maintenance",
+      "title": "Spare Parts Contract for Metro Rail Line",
+      "description": "Limited source bidding",
+      "status": "Awarded",
+      "amount": 265000000,
+      "source": {
+        "name": "PhilGEPS Open Data",
+        "url": "https://www.philgeps.gov.ph/",
+        "datasetUrl": "https://www.philgeps.gov.ph/open-data/",
+        "recordId": "pg-2024-002",
+        "fetchedAt": "2026-05-23T14:32:27.806Z",
+        "documentDate": "2024-05-08",
+        "pageNumber": null,
+        "rawRef": "data/raw/procurement-latest.json#pg-2024-002",
+        "transformationNotes": "Normalized field names only; no value changes."
+      }
+    },
+    {
+      "id": "pg-2025-003",
+      "agency": "Department of Information and Communications Technology",
+      "year": 2025,
+      "category": "ICT Infrastructure",
+      "title": "National Broadband Expansion Equipment",
+      "description": "Public bidding",
+      "status": "For Award",
+      "amount": 430500000,
+      "source": {
+        "name": "PhilGEPS Open Data",
+        "url": "https://www.philgeps.gov.ph/",
+        "datasetUrl": "https://www.philgeps.gov.ph/open-data/",
+        "recordId": "pg-2025-003",
+        "fetchedAt": "2026-05-23T14:32:27.806Z",
+        "documentDate": "2025-01-22",
+        "pageNumber": null,
+        "rawRef": "data/raw/procurement-latest.json#pg-2025-003",
+        "transformationNotes": "Normalized field names only; no value changes."
+      }
+    }
+  ]
+}

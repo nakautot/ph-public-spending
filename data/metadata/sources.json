@@ -1,0 +1,68 @@
+{
+  "updatedAt": "2026-05-23T14:32:27.848Z",
+  "sources": [
+    {
+      "id": "bettergovph-open-budget",
+      "name": "BetterGovPH Open Budget",
+      "url": "https://data.gov.ph/",
+      "datasetUrl": "https://data.gov.ph/dataset",
+      "lastFetchedAt": "2026-05-23T14:32:27.733Z",
+      "lastStatus": "sample-fallback",
+      "lastError": "fetch failed",
+      "notes": "Configured for API/dataset fetch with sample fallback.",
+      "history": [
+        {
+          "fetchedAt": "2026-05-23T00:00:00.000Z",
+          "status": "sample",
+          "datasetUrl": "https://data.gov.ph/dataset",
+          "rawFile": "data/raw/budget-sample.json",
+          "errorMessage": null
+        },
+        {
+          "fetchedAt": "2026-05-23T14:32:27.733Z",
+          "status": "sample-fallback",
+          "datasetUrl": "https://data.gov.ph/dataset",
+          "rawFile": "data/raw/budget-latest.json",
+          "errorMessage": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "philgeps-open-data",
+      "name": "PhilGEPS Open Data",
+      "url": "https://www.philgeps.gov.ph/",
+      "datasetUrl": "https://www.philgeps.gov.ph/open-data/",
+      "lastFetchedAt": "2026-05-23T14:32:27.806Z",
+      "lastStatus": "sample-fallback",
+      "lastError": "fetch failed",
+      "notes": "Configured for procurement records with sample fallback.",
+      "history": [
+        {
+          "fetchedAt": "2026-05-23T00:00:00.000Z",
+          "status": "sample",
+          "datasetUrl": "https://www.philgeps.gov.ph/open-data/",
+          "rawFile": "data/raw/procurement-sample.json",
+          "errorMessage": null
+        },
+        {
+          "fetchedAt": "2026-05-23T14:32:27.806Z",
+          "status": "sample-fallback",
+          "datasetUrl": "https://www.philgeps.gov.ph/open-data/",
+          "rawFile": "data/raw/procurement-latest.json",
+          "errorMessage": "fetch failed"
+        }
+      ]
+    },
+    {
+      "id": "coa-audit-report-pdf",
+      "name": "COA Annual Audit Report",
+      "url": "https://www.coa.gov.ph/",
+      "datasetUrl": "https://www.coa.gov.ph/reports/annual-audit-reports/",
+      "lastFetchedAt": null,
+      "lastStatus": "stub",
+      "lastError": null,
+      "notes": "Future-ready placeholder for PDF parsing workflow.",
+      "history": []
+    }
+  ]
+}

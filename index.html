@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PH Public Spending Transparency</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Philippine Public Spending Transparency</h1>
+      <p class="mission">
+        A neutral civic dashboard that republishes and organizes public Philippine budget
+        and procurement data for easier verification.
+      </p>
+      <p class="disclaimer">
+        This site republishes and organizes publicly available government data. Users should verify information against official government sources.
+      </p>
+      <p class="meta"><strong>Last updated:</strong> <span id="lastUpdated">Loading…</span></p>
+    </header>
+
+    <main>
+      <section class="summary-grid" aria-label="Summary cards">
+        <article class="card">
+          <h2>Total Budget Allocation</h2>
+          <p id="budgetTotal">₱0</p>
+        </article>
+        <article class="card">
+          <h2>Total Procurement Value</h2>
+          <p id="procurementTotal">₱0</p>
+        </article>
+        <article class="card">
+          <h2>Budget Records</h2>
+          <p id="budgetCount">0</p>
+        </article>
+        <article class="card">
+          <h2>Procurement Records</h2>
+          <p id="procurementCount">0</p>
+        </article>
+      </section>
+
+      <section aria-label="Filters" class="filters">
+        <h2>Search and Filter</h2>
+        <div class="filter-grid">
+          <label>Search
+            <input id="searchInput" type="search" placeholder="Agency, title, category" />
+          </label>
+          <label>Agency
+            <select id="agencyFilter"><option value="">All agencies</option></select>
+          </label>
+          <label>Year
+            <select id="yearFilter"><option value="">All years</option></select>
+          </label>
+          <label>Category
+            <select id="categoryFilter"><option value="">All categories</option></select>
+          </label>
+          <label>Source
+            <select id="sourceFilter"><option value="">All sources</option></select>
+          </label>
+        </div>
+      </section>
+
+      <section>
+        <h2>Budget Allocation Records</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Agency</th>
+                <th>Year</th>
+                <th>Category</th>
+                <th>Title</th>
+                <th>Amount</th>
+                <th>Source</th>
+              </tr>
+            </thead>
+            <tbody id="budgetTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Procurement / Contract Awards</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Agency</th>
+                <th>Year</th>
+                <th>Category</th>
+                <th>Title</th>
+                <th>Value</th>
+                <th>Source</th>
+              </tr>
+            </thead>
+            <tbody id="procurementTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Facts shown here are sourced from official public datasets. This project does not imply wrongdoing and does not provide legal conclusions.
+      </p>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
