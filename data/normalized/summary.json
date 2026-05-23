@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-05-23T14:32:27.878Z",
+  "totals": {
+    "budgetAmount": 54150000000,
+    "procurementAmount": 793500000,
+    "budgetRecords": 3,
+    "procurementRecords": 3
+  },
+  "datasets": {
+    "budget": "data/normalized/budget.json",
+    "procurement": "data/normalized/procurement.json"
+  }
+}

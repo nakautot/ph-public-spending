@@ -1,0 +1,42 @@
+{
+  "source": {
+    "name": "BetterGovPH Open Budget",
+    "url": "https://data.gov.ph/",
+    "datasetUrl": "https://data.gov.ph/dataset",
+    "fetchedAt": "2026-05-23T14:32:27.733Z",
+    "status": "sample-fallback",
+    "errorMessage": "fetch failed"
+  },
+  "records": [
+    {
+      "id": "bg-2024-001",
+      "agency": "Department of Health",
+      "year": 2024,
+      "category": "Health Services",
+      "title": "National Immunization Program",
+      "description": "Allocation for routine immunization coverage expansion.",
+      "amount": 18500000000,
+      "documentDate": "2024-01-15"
+    },
+    {
+      "id": "bg-2024-002",
+      "agency": "Department of Education",
+      "year": 2024,
+      "category": "Basic Education",
+      "title": "School Building Program",
+      "description": "Capital outlay for classroom construction and repairs.",
+      "amount": 12750000000,
+      "documentDate": "2024-01-18"
+    },
+    {
+      "id": "bg-2025-003",
+      "agency": "Department of Public Works and Highways",
+      "year": 2025,
+      "category": "Infrastructure",
+      "title": "Flood Control Projects",
+      "description": "Budget for flood mitigation structures in priority regions.",
+      "amount": 22900000000,
+      "documentDate": "2025-02-03"
+    }
+  ]
+}
